@@ -13,3 +13,4 @@
 - Hoe kan ik mijn tijd effectief verdelen?
 - Hoe kan ik mijn werk effectief documenteren in mijn learning journal?
 - Hoe kon ik mijn bewijslast op de juiste manier opleveren?
+- Hoe kan ik mijn sterke en zwakke punten gebruiken om anderen te helpen?
