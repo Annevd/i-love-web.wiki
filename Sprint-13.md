@@ -37,14 +37,23 @@ Stel je voor dat je een website wilt maken. Zonder framework moet je zelf alles 
 - [Getting Started with Directus and SvelteKit Youtube Tutorial](https://www.youtube.com/watch?v=V-RyeZu_Z20)
 - [Sveltekit Interactive Tutorial](https://learn.svelte.dev/tutorial/introducing-sveltekit)
 
+### [What is Svelte?](https://kit.svelte.dev/docs/introduction#what-is-svelte)
+
+In short, Svelte is a way of writing user interface components — like a navigation bar, comment section, or contact form — that users see and interact with in their browsers. The Svelte compiler converts your components to JavaScript that can be run to render the HTML for the page and to CSS that styles the page. 
 
 ### [What is Sveltekit?](https://kit.svelte.dev/docs/introduction#what-is-sveltekit)
 
 SvelteKit is a framework for rapidly developing robust, performant web applications using [Svelte](https://svelte.dev/). If you're coming from React, SvelteKit is similar to Next. If you're coming from Vue, SvelteKit is similar to Nuxt.
 
-### [What is Svelte?](https://kit.svelte.dev/docs/introduction#what-is-svelte)
+**Project structure:**
 
-In short, Svelte is a way of writing user interface components — like a navigation bar, comment section, or contact form — that users see and interact with in their browsers. The Svelte compiler converts your components to JavaScript that can be run to render the HTML for the page and to CSS that styles the page. 
+- `package.json` will be familiar if you've worked with Node.js before. It lists the project's dependencies — including svelte and @sveltejs/kit — and a variety of scripts for interacting with the SvelteKit CLI.
+- `svelte.config.js` contains your project configuration.
+-vite.config.js contains the [Vite](https://vitejs.dev/) configuration. Because SvelteKit uses Vite, you can use [Vite features](https://vitejs.dev/guide/features.html) like hot module replacement, TypeScript support, static asset handling and so on.
+
+- `src` is where your app's source code goes. src/app.html is your page template (SvelteKit replaces the %sveltekit.head% and %sveltekit.body% as appropriate), and src/routes defines the [routes](https://learn.svelte.dev/tutorial/pages) of your app.
+
+- Finally, `static` contains any assets (like a favicon.png or a robots.txt) that should be included when your app is deployed.
 
 ### [Sveltkit VS Svelte](https://kit.svelte.dev/docs/introduction#sveltekit-vs-svelte)
 
@@ -84,3 +93,7 @@ Je kunt server-side rendering en API-routes toevoegen met bestanden zoals `hooks
 Start je ontwikkelserver met: `npm run dev`
 
 Voor een uitgebreide tutorial om ook met Directus te werken klik [hier](https://docs.directus.io/blog/getting-started-directus-sveltekit.html).
+
+**Screenshot van de interactive tutorial over hoe je pagina's maakt:**
+
+![image](https://github.com/user-attachments/assets/1feaf73f-cc9c-4e0a-b9fc-42dbd8e0c7d5)
