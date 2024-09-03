@@ -17,6 +17,7 @@
 - Hoe kan ik mijn sterke en zwakke punten gebruiken om anderen te helpen?
 
 # Learning journal
+# Week 1
 
 ## Frameworks
 
