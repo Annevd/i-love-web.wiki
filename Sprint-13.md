@@ -32,6 +32,9 @@ Stel je voor dat je een website wilt maken. Zonder framework moet je zelf alles 
 
 - [Creating a project with Sveltekit](https://kit.svelte.dev/docs/creating-a-project)
 - [Getting started with Directus & Sveltekit](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
+- [Sveltekit Docs](https://kit.svelte.dev/docs/introduction)
+- [Getting started with Svelte](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started)
+
 
 ### [What is Sveltekit?](https://kit.svelte.dev/docs/introduction#what-is-sveltekit)
 
@@ -60,3 +63,22 @@ SvelteKit helps you build web apps while following modern best practices and pro
 - **Onderhoudbaarheid & Schaalbaarheid**: Ze bieden gestructureerde manieren om je applicatie te laten groeien en blijven up-to-date met de nieuwste webstandaarden.
 
 Zonder een framework kost het meer tijd om basisfunctionaliteiten zelf te ontwikkelen en te onderhouden.
+
+### Hoe gebruik je Sveltekit in je eigen project?
+
+**In terminal:**
+
+1. `npm create svelte@latest my-app`
+2. `cd my-app`
+3. `npm install`
+4. `npm run dev`
+
+Na installatie zie je een projectstructuur die mappen zoals `src` (waar je broncode komt), `routes` (voor je pagina's), en `static` (voor statische bestanden zoals afbeeldingen) bevat.
+
+Binnen de `src/routes` map kun je een nieuwe `.svelte` bestand aanmaken, bijvoorbeeld `about.svelte`, en dit zal automatisch een nieuwe route `/about` creëren in je applicatie.
+
+Je kunt server-side rendering en API-routes toevoegen met bestanden zoals `hooks.server.js` of door .js-bestanden toe te voegen in de `src/routes/api` map.
+
+Start je ontwikkelserver met: `npm run dev`
+
+Voor een uitgebreide tutorial om ook met Directus te werken klik [hier](https://docs.directus.io/blog/getting-started-directus-sveltekit.html).
