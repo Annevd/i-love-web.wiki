@@ -97,3 +97,8 @@ Voor een uitgebreide tutorial om ook met Directus te werken klik [hier](https://
 **Screenshot van de interactive tutorial over hoe je pagina's maakt:**
 
 ![image](https://github.com/user-attachments/assets/1feaf73f-cc9c-4e0a-b9fc-42dbd8e0c7d5)
+
+**Screenshot van de interactive tutorial over hoe je een layout maakt:**
+
+![image](https://github.com/user-attachments/assets/86c5e4c8-25c6-4b56-8376-e3a90c8e6642)
+
