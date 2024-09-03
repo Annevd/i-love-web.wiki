@@ -35,6 +35,7 @@ Stel je voor dat je een website wilt maken. Zonder framework moet je zelf alles 
 - [Sveltekit Docs](https://kit.svelte.dev/docs/introduction)
 - [Getting started with Svelte](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started)
 - [Getting Started with Directus and SvelteKit Youtube Tutorial](https://www.youtube.com/watch?v=V-RyeZu_Z20)
+- [Sveltekit Interactive Tutorial](https://learn.svelte.dev/tutorial/introducing-sveltekit)
 
 
 ### [What is Sveltekit?](https://kit.svelte.dev/docs/introduction#what-is-sveltekit)
