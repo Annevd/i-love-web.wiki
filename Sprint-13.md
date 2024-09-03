@@ -102,3 +102,12 @@ Voor een uitgebreide tutorial om ook met Directus te werken klik [hier](https://
 
 ![image](https://github.com/user-attachments/assets/86c5e4c8-25c6-4b56-8376-e3a90c8e6642)
 
+**Screenshot van de interactive tutorial over hoe je pagina's met een slug maakt:**
+
+![image](https://github.com/user-attachments/assets/1c71776b-9595-4420-9244-35f61aa1e2d0)
+
+**Screenshot van de interactive tutorial over hoe je data ophaalt en rendert:**
+
+![image](https://github.com/user-attachments/assets/488089da-abc0-4984-93b8-c99c6c8160df)
+![image](https://github.com/user-attachments/assets/1b7860ba-cc14-47d1-a8f1-41d8c63cec74)
+
