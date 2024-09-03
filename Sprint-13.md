@@ -1,1 +1,62 @@
-.
+# Leervragen
+
+**Reflectievragen:**
+
+- **Wat kan ik zelfstandig?:** HTML, CSS, basic interacties met Javascript, simpele routes maken
+
+- **Wat kan ik met hulp?:** POST Routes maken, POSTEN met client-side Javascript
+
+**Leervragen:**
+
+- Hoe combineer je een CMS met een framework?
+- Hoe zet je een project met een framework op?
+- Hoe werk je effectief samen d.m.v. issues en pull requests?
+- Hoe kan ik mijn tijd effectief verdelen?
+- Hoe kan ik mijn werk effectief documenteren in mijn learning journal?
+- Hoe kon ik mijn bewijslast op de juiste manier opleveren?
+- Hoe kan ik mijn sterke en zwakke punten gebruiken om anderen te helpen?
+
+# Learning journal
+
+## Frameworks
+
+Een framework in de context van frontend is een set van tools, bibliotheken, en richtlijnen helpt bij het bouwen en structureren van softwaretoepassingen. Het biedt een basisstructuur waarbinnen ontwikkelaars hun code kunnen schrijven, waardoor ze niet alles vanaf nul hoeven op te bouwen.
+
+**Bijvoorbeeld:**
+
+Stel je voor dat je een website wilt maken. Zonder framework moet je zelf alles regelen: van het opzetten van de server tot het maken van de HTML, CSS, en JavaScript code voor de gebruikersinterface. Met een framework, zoals SvelteKit, krijg je een startpunt met alle basisfunctionaliteiten al ingebouwd. Je kunt je dan concentreren op het schrijven van de specifieke logica voor jouw website, terwijl het framework zorgt voor de onderliggende zaken.
+
+## Sveltekit
+
+**Handige links:**
+
+- [Creating a project with Sveltekit](https://kit.svelte.dev/docs/creating-a-project)
+- [Getting started with Directus & Sveltekit](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
+
+### [What is Sveltekit?](https://kit.svelte.dev/docs/introduction#what-is-sveltekit)
+
+SvelteKit is a framework for rapidly developing robust, performant web applications using [Svelte](https://svelte.dev/). If you're coming from React, SvelteKit is similar to Next. If you're coming from Vue, SvelteKit is similar to Nuxt.
+
+### [What is Svelte?](https://kit.svelte.dev/docs/introduction#what-is-svelte)
+
+In short, Svelte is a way of writing user interface components — like a navigation bar, comment section, or contact form — that users see and interact with in their browsers. The Svelte compiler converts your components to JavaScript that can be run to render the HTML for the page and to CSS that styles the page. 
+
+### [Sveltkit VS Svelte](https://kit.svelte.dev/docs/introduction#sveltekit-vs-svelte)
+
+Svelte renders UI components. You can compose these components and render an entire page with just Svelte, but you need more than just Svelte to write an entire app.
+
+SvelteKit helps you build web apps while following modern best practices and providing solutions to common development challenges. It offers everything from basic functionalities — like a [router](https://kit.svelte.dev/docs/glossary#routing) that updates your UI when a link is clicked — to more advanced capabilities. Its extensive list of features includes [build optimizations](https://vitejs.dev/guide/features.html#build-optimizations) to load only the minimal required code; [offline support](https://kit.svelte.dev/docs/service-workers); [preloading](https://kit.svelte.dev/docs/link-options#data-sveltekit-preload-data) pages before user navigation; [configurable rendering](https://kit.svelte.dev/docs/page-options) to handle different parts of your app on the server via [SSR](https://kit.svelte.dev/docs/glossary#ssr), in the browser through [client-side rendering](https://kit.svelte.dev/docs/glossary#csr), or at build-time with [prerendering](https://kit.svelte.dev/docs/glossary#prerendering); [image optimization](https://kit.svelte.dev/docs/images); and much more. Building an app with all the modern best practices is fiendishly complicated, but SvelteKit does all the boring stuff for you so that you can get on with the creative part.
+
+### Waarom een Framework zoals SvelteKit Gebruiken?
+
+- **Efficiëntie & Productiviteit**: Frameworks zoals SvelteKit bieden herbruikbare componenten en automatische configuraties zoals routing, waardoor je sneller kunt ontwikkelen.
+
+- **Best Practices & Consistentie**: Ze zorgen voor een gestandaardiseerde projectstructuur en bieden moderne webfunctionaliteiten zoals server-side rendering (SSR) zonder extra moeite.
+
+- **Betere Prestaties**: Frameworks optimaliseren automatisch de gegenereerde code voor snellere laadtijden en betere prestaties.
+
+- **Community & Ondersteuning**: Een grote community betekent toegang tot tools, plugins, documentatie en voorbeelden, wat het oplossen van problemen vereenvoudigt.
+
+- **Onderhoudbaarheid & Schaalbaarheid**: Ze bieden gestructureerde manieren om je applicatie te laten groeien en blijven up-to-date met de nieuwste webstandaarden.
+
+Zonder een framework kost het meer tijd om basisfunctionaliteiten zelf te ontwikkelen en te onderhouden.
